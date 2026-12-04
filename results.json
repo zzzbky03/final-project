@@ -1,0 +1,12 @@
+{
+ "question": "Did the 2018 US tariff cut US imports of pet food and dog leashes from China?",
+ "design": "DiD",
+ "estimand": "effect on the treated (China)",
+ "estimate": -0.8873942014619075,
+ "se": 0.8903702182019654,
+ "n": 638,
+ "unit": "log points of US imports from China",
+ "baseline": 325.632932,
+ "threshold": -0.2231435513142097,
+ "robustness_value": 0.04127500017581905
+}
