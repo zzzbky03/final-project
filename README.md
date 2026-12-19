@@ -4,7 +4,7 @@ I use difference-in-differences to see if the 2018 US tariff (Section 301, List 
 
 **Video:** https://drive.google.com/file/d/1iK4wG9qc9JhhSYO8oe1H8GHSPW11yDnZ/view?usp=sharing
 
-**Dashboard:** 
+**Dashboard:** https://final-project-nk65zcgmn7vejgfqd2hvye.streamlit.app/
 
 ## Question and decision
 
